@@ -1,14 +1,3 @@
-# Data Setup
-```
-Run setup.sql in bigquery console
-```
-
-# Cloning the repository
-```
-cd ~
-git clone https://github.com/murlik1/adk-examples.git
-```
-
 # Virtual Environment Setup
 ```
 cd ~ 
